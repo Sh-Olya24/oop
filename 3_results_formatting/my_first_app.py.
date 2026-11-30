@@ -5,3 +5,9 @@ print("Привіт!")
 print("Мене звати", name)
 print("Моє улюблене місто —", city)
 print("Це моя перша програма на Python!")
+from datetime import datetime
+
+name = "Ольга Штигар"
+location = "Львів"
+
+print(f"{name} start programming at {datetime.now()}. {location} is the best city!")
