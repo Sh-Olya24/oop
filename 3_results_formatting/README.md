@@ -1,5 +1,5 @@
 <p align=“center”>
-  <img src=“college_logo.png” width=“200”>
+  <img src=“college_logo.jpg.” width=“200”>
 </p>
 Звіт до роботи
 Тема: Вступні заняття: налаштування середовища, початок роботи з Python та Markdown.
