@@ -1,5 +1,5 @@
 <p align=“center”>
-  <img src=“college_logo.jpg” width=“200”>
+  <img src=“college_logo.jpg.” width=“200”>
 </p>
 Звіт до роботи
 Тема: Вступні заняття: налаштування середовища, початок роботи з Python та Markdown.
@@ -9,7 +9,7 @@
 Виконання роботи
 Завдання 1. Налаштування середовища
 
-Встановила та налаштувала Visual Studio Code. Додала необхідні розширення Python, Jupyter та GitHub Copilot. Перевірила роботу середовища та підсвічування коду Python.
+Встановила та налаштувала Visual Studio Code. Додала необхідні розширення Python, Jupyter та GitHub Copilot. Перевірила роботу середовища та підсвічування коду Python.![Результат виконання Python](./python_result.png)
 
 Завдання 2. Створення першої програми Python
 
