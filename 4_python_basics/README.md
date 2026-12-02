@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="college_logo.jpg" width="200">
+</p>
+
 # **Звіт до роботи**
 
 **Тема:** Основи програмування на Python
