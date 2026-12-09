@@ -1,0 +1,5 @@
+print("True:", True, type(True))
+print("False:", False, type(False))
+print("None:", None, type(None))
+print("Ellipsis:", Ellipsis, type(Ellipsis))
+print("__debug__:", __debug__, type(__debug__))
